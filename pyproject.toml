@@ -19,6 +19,7 @@ dependencies = [
     "requests>=2.34.2",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+    "tensorflow>=2.22.0",
     "xarray>=2026.9.0",
 ]
 
